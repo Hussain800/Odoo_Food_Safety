@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="seq_food_establishment" model="ir.sequence">
+        <field name="name">Food Establishment</field>
+        <field name="code">food.establishment</field>
+        <field name="prefix">EST/</field>
+        <field name="padding">4</field>
+        <field name="company_id" eval="False"/>
+    </record>
+
+    <record id="seq_food_inspection" model="ir.sequence">
+        <field name="name">Food Inspection</field>
+        <field name="code">food.inspection</field>
+        <field name="prefix">INSP/</field>
+        <field name="padding">4</field>
+        <field name="company_id" eval="False"/>
+    </record>
+
+    <record id="seq_food_certificate" model="ir.sequence">
+        <field name="name">Food Certificate</field>
+        <field name="code">food.certificate</field>
+        <field name="prefix">CERT/</field>
+        <field name="padding">4</field>
+        <field name="company_id" eval="False"/>
+    </record>
+</odoo>

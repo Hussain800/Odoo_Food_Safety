@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="food_safety_root_menu" name="Food Safety" sequence="10"/>
+    <menuitem id="food_establishment_menu" name="Establishments" parent="food_safety_root_menu" action="action_food_establishment" sequence="10"/>
+    <menuitem id="food_inspection_menu" name="Inspections" parent="food_safety_root_menu" action="action_food_inspection" sequence="20"/>
+    <menuitem id="food_finding_menu" name="Findings" parent="food_safety_root_menu" action="action_food_finding" sequence="30"/>
+    <menuitem id="food_certificate_menu" name="Certificates" parent="food_safety_root_menu" action="action_food_certificate" sequence="40"/>
+    <menuitem id="food_safety_config_menu" name="Configuration" parent="food_safety_root_menu" sequence="90"/>
+    <menuitem id="food_violation_tag_menu" name="Violation Tags" parent="food_safety_config_menu" action="action_food_violation_tag" sequence="10"/>
+</odoo>

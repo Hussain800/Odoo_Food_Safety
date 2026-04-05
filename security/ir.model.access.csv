@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_food_establishment_user,food.establishment user,model_food_establishment,base.group_user,1,1,1,1
+access_food_inspection_user,food.inspection user,model_food_inspection,base.group_user,1,1,1,1
+access_food_finding_user,food.finding user,model_food_finding,base.group_user,1,1,1,1
+access_food_certificate_user,food.certificate user,model_food_certificate,base.group_user,1,1,1,1
+access_food_violation_tag_user,food.violation.tag user,model_food_violation_tag,base.group_user,1,1,1,1

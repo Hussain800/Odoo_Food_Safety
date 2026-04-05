@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="food_violation_tag_temperature" model="food.violation.tag">
+        <field name="name">Temperature Control</field>
+        <field name="code">TEMP</field>
+        <field name="color">1</field>
+        <field name="description">Cold chain, hot holding, and probe-verification issues.</field>
+    </record>
+
+    <record id="food_violation_tag_hygiene" model="food.violation.tag">
+        <field name="name">Personal Hygiene</field>
+        <field name="code">HYGIENE</field>
+        <field name="color">3</field>
+        <field name="description">Handwashing, gloves, uniforms, and illness reporting controls.</field>
+    </record>
+
+    <record id="food_violation_tag_sanitation" model="food.violation.tag">
+        <field name="name">Cleaning and Sanitation</field>
+        <field name="code">SAN</field>
+        <field name="color">6</field>
+        <field name="description">Surface sanitizing schedules, chemical dilution, and equipment cleanliness.</field>
+    </record>
+
+    <record id="food_violation_tag_pest" model="food.violation.tag">
+        <field name="name">Pest Control</field>
+        <field name="code">PEST</field>
+        <field name="color">2</field>
+        <field name="description">Evidence of pests, trapping gaps, or pest-proofing deficiencies.</field>
+    </record>
+
+    <record id="food_violation_tag_labeling" model="food.violation.tag">
+        <field name="name">Labeling and Traceability</field>
+        <field name="code">LABEL</field>
+        <field name="color">4</field>
+        <field name="description">Date labels, allergen declarations, supplier records, and batch traceability.</field>
+    </record>
+
+    <record id="food_establishment_marina_grill" model="food.establishment">
+        <field name="name">Marina Spice Grill</field>
+        <field name="code">EST-001</field>
+        <field name="trade_license_no">TRL-2026-4412</field>
+        <field name="owner_name">Rashid Hospitality Group</field>
+        <field name="phone">+971 4 501 1101</field>
+        <field name="email">ops@marinaspice.ae</field>
+        <field name="address">Ground Floor, Marina Walk, Dubai Marina, Dubai</field>
+        <field name="cuisine_type">Contemporary Emirati Grill</field>
+        <field name="risk_level">medium</field>
+    </record>
+
+    <record id="food_establishment_deira_market" model="food.establishment">
+        <field name="name">Deira Fresh Market Kitchen</field>
+        <field name="code">EST-002</field>
+        <field name="trade_license_no">TRL-2026-4588</field>
+        <field name="owner_name">Al Noor Retail Foods</field>
+        <field name="phone">+971 4 501 1102</field>
+        <field name="email">quality@deirafresh.ae</field>
+        <field name="address">Baniyas Road, Deira, Dubai</field>
+        <field name="cuisine_type">Fresh Prepared Foods</field>
+        <field name="risk_level">high</field>
+    </record>
+
+    <record id="food_establishment_jumeirah_bistro" model="food.establishment">
+        <field name="name">Jumeirah Family Bistro</field>
+        <field name="code">EST-003</field>
+        <field name="trade_license_no">TRL-2026-4714</field>
+        <field name="owner_name">Blue Palm Restaurants LLC</field>
+        <field name="phone">+971 4 501 1103</field>
+        <field name="email">hello@jumeirahbistro.ae</field>
+        <field name="address">Sunset Mall District, Jumeirah 3, Dubai</field>
+        <field name="cuisine_type">Mediterranean Family Dining</field>
+        <field name="risk_level">low</field>
+    </record>
+
+    <record id="food_establishment_quoz_commissary" model="food.establishment">
+        <field name="name">Al Quoz Central Commissary</field>
+        <field name="code">EST-004</field>
+        <field name="trade_license_no">TRL-2026-4981</field>
+        <field name="owner_name">Metro Meal Prep Services</field>
+        <field name="phone">+971 4 501 1104</field>
+        <field name="email">qa@metrocommissary.ae</field>
+        <field name="address">Warehouse 14, Al Quoz Industrial Area 3, Dubai</field>
+        <field name="cuisine_type">Central Kitchen and Catering</field>
+        <field name="risk_level">critical</field>
+    </record>
+
+    <record id="food_establishment_silicon_bakery" model="food.establishment">
+        <field name="name">Silicon Oasis Bakery Lab</field>
+        <field name="code">EST-005</field>
+        <field name="trade_license_no">TRL-2026-5033</field>
+        <field name="owner_name">BakeSphere Foods DMCC</field>
+        <field name="phone">+971 4 501 1105</field>
+        <field name="email">compliance@bakelab.ae</field>
+        <field name="address">Techno Hub Block B, Dubai Silicon Oasis, Dubai</field>
+        <field name="cuisine_type">Artisan Bakery Production</field>
+        <field name="risk_level">medium</field>
+    </record>
+
+    <record id="food_inspection_marina_apr" model="food.inspection">
+        <field name="name">INSP-2026-0410</field>
+        <field name="establishment_id" ref="food_establishment_marina_grill"/>
+        <field name="inspector_id" ref="base.user_admin"/>
+        <field name="inspection_date">2026-04-01</field>
+        <field name="status">passed</field>
+        <field name="score">92</field>
+        <field name="notes">Well-managed line operations with minor sanitation follow-up on prep bench scheduling.</field>
+    </record>
+
+    <record id="food_inspection_deira_apr" model="food.inspection">
+        <field name="name">INSP-2026-0411</field>
+        <field name="establishment_id" ref="food_establishment_deira_market"/>
+        <field name="inspector_id" ref="base.user_admin"/>
+        <field name="inspection_date">2026-04-02</field>
+        <field name="status">failed</field>
+        <field name="score">61</field>
+        <field name="notes">Multiple chilled-display readings exceeded internal thresholds. Corrective actions requested within 48 hours.</field>
+    </record>
+
+    <record id="food_inspection_jumeirah_apr" model="food.inspection">
+        <field name="name">INSP-2026-0412</field>
+        <field name="establishment_id" ref="food_establishment_jumeirah_bistro"/>
+        <field name="inspector_id" ref="base.user_admin"/>
+        <field name="inspection_date">2026-04-03</field>
+        <field name="status">passed</field>
+        <field name="score">96</field>
+        <field name="notes">Excellent hygiene controls, verified training records, and strong allergen labeling discipline.</field>
+    </record>
+
+    <record id="food_inspection_quoz_apr" model="food.inspection">
+        <field name="name">INSP-2026-0413</field>
+        <field name="establishment_id" ref="food_establishment_quoz_commissary"/>
+        <field name="inspector_id" ref="base.user_admin"/>
+        <field name="inspection_date">2026-04-04</field>
+        <field name="status">in_progress</field>
+        <field name="score">54</field>
+        <field name="notes">Facility remains under active follow-up for zoning, pest-control documentation, and sanitation validation.</field>
+    </record>
+
+    <record id="food_inspection_silicon_apr" model="food.inspection">
+        <field name="name">INSP-2026-0414</field>
+        <field name="establishment_id" ref="food_establishment_silicon_bakery"/>
+        <field name="inspector_id" ref="base.user_admin"/>
+        <field name="inspection_date">2026-04-05</field>
+        <field name="status">draft</field>
+        <field name="score">78</field>
+        <field name="notes">Opening checklist prepared for scheduled walkthrough of production room, cooling racks, and dispatch flow.</field>
+    </record>
+
+    <record id="food_finding_marina_sanitation" model="food.finding">
+        <field name="name">Sanitizer test strips not logged at closing</field>
+        <field name="inspection_id" ref="food_inspection_marina_apr"/>
+        <field name="severity">medium</field>
+        <field name="status">resolved</field>
+        <field name="deadline_date">2026-04-05</field>
+        <field name="description">Closing shift sanitized surfaces correctly but failed to attach verification strip readings to the daily checklist.</field>
+        <field name="corrective_action">Reinforced close-down verification and added supervisor sign-off.</field>
+        <field name="tag_ids" eval="[(6, 0, [ref('food_violation_tag_sanitation')])]"/>
+    </record>
+
+    <record id="food_finding_deira_temperature" model="food.finding">
+        <field name="name">Ready-to-eat salad display above safe temperature</field>
+        <field name="inspection_id" ref="food_inspection_deira_apr"/>
+        <field name="severity">critical</field>
+        <field name="status">open</field>
+        <field name="deadline_date">2026-04-06</field>
+        <field name="description">Front chilled display was measured above the accepted holding range during peak trading hours.</field>
+        <field name="corrective_action">Calibrate display refrigeration, isolate affected products, and submit corrected monitoring logs.</field>
+        <field name="tag_ids" eval="[(6, 0, [ref('food_violation_tag_temperature'), ref('food_violation_tag_labeling')])]"/>
+    </record>
+
+    <record id="food_finding_deira_hygiene" model="food.finding">
+        <field name="name">Handwash station consumables incomplete</field>
+        <field name="inspection_id" ref="food_inspection_deira_apr"/>
+        <field name="severity">high</field>
+        <field name="status">in_progress</field>
+        <field name="deadline_date">2026-04-07</field>
+        <field name="description">One food prep station lacked disposable towels and visible handwashing reminders.</field>
+        <field name="corrective_action">Restock consumables, add visual prompts, and verify every shift handover.</field>
+        <field name="tag_ids" eval="[(6, 0, [ref('food_violation_tag_hygiene')])]"/>
+    </record>
+
+    <record id="food_finding_jumeirah_labeling" model="food.finding">
+        <field name="name">Two deli items missing prep-time labels</field>
+        <field name="inspection_id" ref="food_inspection_jumeirah_apr"/>
+        <field name="severity">low</field>
+        <field name="status">resolved</field>
+        <field name="deadline_date">2026-04-03</field>
+        <field name="description">Labels were applied immediately during inspection; product traceability otherwise intact.</field>
+        <field name="corrective_action">Updated labeling checklist and retrained cold-kitchen lead.</field>
+        <field name="tag_ids" eval="[(6, 0, [ref('food_violation_tag_labeling')])]"/>
+    </record>
+
+    <record id="food_finding_quoz_pest" model="food.finding">
+        <field name="name">External loading door pest barrier damaged</field>
+        <field name="inspection_id" ref="food_inspection_quoz_apr"/>
+        <field name="severity">critical</field>
+        <field name="status">open</field>
+        <field name="deadline_date">2026-04-08</field>
+        <field name="description">The loading dock brush seal was torn, leaving a visible gap adjacent to ingredient intake.</field>
+        <field name="corrective_action">Replace seal immediately and provide pest-control contractor verification report.</field>
+        <field name="tag_ids" eval="[(6, 0, [ref('food_violation_tag_pest')])]"/>
+    </record>
+
+    <record id="food_finding_quoz_sanitation" model="food.finding">
+        <field name="name">Utensil wash area missing validated chemical dilution log</field>
+        <field name="inspection_id" ref="food_inspection_quoz_apr"/>
+        <field name="severity">high</field>
+        <field name="status">in_progress</field>
+        <field name="deadline_date">2026-04-09</field>
+        <field name="description">Sanitizer buckets were in use, but batch dilution records were incomplete for the morning shift.</field>
+        <field name="corrective_action">Standardize dilution records per line and attach supervisor verification.</field>
+        <field name="tag_ids" eval="[(6, 0, [ref('food_violation_tag_sanitation')])]"/>
+    </record>
+
+    <record id="food_finding_silicon_temperature" model="food.finding">
+        <field name="name">Cooling rack monitoring requires follow-up</field>
+        <field name="inspection_id" ref="food_inspection_silicon_apr"/>
+        <field name="severity">medium</field>
+        <field name="status">open</field>
+        <field name="deadline_date">2026-04-10</field>
+        <field name="description">Initial pre-inspection review noted gaps in time-stamped cooling records for cream-filled products.</field>
+        <field name="corrective_action">Validate cooldown logs across the full production shift and attach probe readings.</field>
+        <field name="tag_ids" eval="[(6, 0, [ref('food_violation_tag_temperature')])]"/>
+    </record>
+
+    <record id="food_certificate_marina" model="food.certificate">
+        <field name="name">CERT-2026-0101</field>
+        <field name="establishment_id" ref="food_establishment_marina_grill"/>
+        <field name="inspection_id" ref="food_inspection_marina_apr"/>
+        <field name="issue_date">2026-04-01</field>
+        <field name="expiry_date">2027-03-31</field>
+        <field name="status">active</field>
+        <field name="notes">Operational hygiene certificate renewed after satisfactory routine inspection.</field>
+    </record>
+
+    <record id="food_certificate_deira" model="food.certificate">
+        <field name="name">CERT-2026-0102</field>
+        <field name="establishment_id" ref="food_establishment_deira_market"/>
+        <field name="inspection_id" ref="food_inspection_deira_apr"/>
+        <field name="issue_date">2026-01-15</field>
+        <field name="expiry_date">2026-04-15</field>
+        <field name="status">draft</field>
+        <field name="notes">Renewal pending closure of critical refrigeration corrective action.</field>
+    </record>
+
+    <record id="food_certificate_jumeirah" model="food.certificate">
+        <field name="name">CERT-2026-0103</field>
+        <field name="establishment_id" ref="food_establishment_jumeirah_bistro"/>
+        <field name="inspection_id" ref="food_inspection_jumeirah_apr"/>
+        <field name="issue_date">2026-04-03</field>
+        <field name="expiry_date">2027-04-02</field>
+        <field name="status">active</field>
+        <field name="notes">Issued with commendation for strong allergen and labeling controls.</field>
+    </record>
+
+    <record id="food_certificate_quoz" model="food.certificate">
+        <field name="name">CERT-2026-0104</field>
+        <field name="establishment_id" ref="food_establishment_quoz_commissary"/>
+        <field name="inspection_id" ref="food_inspection_quoz_apr"/>
+        <field name="issue_date">2025-04-15</field>
+        <field name="expiry_date">2026-04-01</field>
+        <field name="status">expired</field>
+        <field name="notes">Certificate expired pending closeout of multiple critical observations.</field>
+    </record>
+
+    <record id="food_certificate_silicon" model="food.certificate">
+        <field name="name">CERT-2026-0105</field>
+        <field name="establishment_id" ref="food_establishment_silicon_bakery"/>
+        <field name="inspection_id" ref="food_inspection_silicon_apr"/>
+        <field name="issue_date">2026-02-10</field>
+        <field name="expiry_date">2027-02-09</field>
+        <field name="status">active</field>
+        <field name="notes">Bakery production certification remains active with monitoring follow-up scheduled.</field>
+    </record>
+</odoo>
